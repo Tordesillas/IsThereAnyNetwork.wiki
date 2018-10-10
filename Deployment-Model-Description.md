@@ -1,6 +1,6 @@
 # Description du modèle de déploiement
 
-## Diagramme de composant
+## Diagramme de composants
 
 ![Diagramme de composant](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/ComponentDiagram.svg?sanitize=true)
 
