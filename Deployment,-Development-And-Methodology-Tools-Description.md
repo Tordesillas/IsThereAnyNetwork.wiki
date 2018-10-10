@@ -13,8 +13,8 @@ Android nous donne la possibilité d’accéder aux informations de réception, 
 
 **Serveur** : node.js/ExpressJS
 
-**Base de données** : MongoDB  
-Un serveur node.js est facile à déployer et bien intégré avec une base de données MangoDB.
+**Base de données** : MongoDB
+Un serveur node.js est facile à déployer et bien intégré avec une base de données MongoDB en utilisant Mongoose.
 
 ## Outils de déploiement
 
