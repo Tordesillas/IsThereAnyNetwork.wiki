@@ -7,12 +7,12 @@ Le retour vers l’utilisateur se ferait idéalement par une carte indiquant la 
 
 
 
-→ Extraction d'une fenêtre glissante (ex. 1 jour)
-→ Discrétisation des coordonnées GPS (arrondi à un certain ordre de grandeur?)
-→ Filtre (image) gaussien avec un noyau de dimension significative.
-Ajustement des poids en fonction de la quantité de données?
-Les intervalles sans données ne sont pas pris en compte, et le coefficient de normalisation est ajusté pour normaliser seulement les données présentes.
-→ Seuillage en fonction du coefficient de normalisation
-→ Seuillage pour éliminer les valeurs trop faibles/trop fortes.
-→ Discrétisation et normalisation des niveau en fonction de n intervalles
-→ Filtre sur la durée?
+1. → Extraction d'une fenêtre glissante (ex. 1 jour)
+1. → Discrétisation des coordonnées GPS (arrondi à un certain ordre de grandeur?)
+1. → Filtre (image) gaussien avec un noyau de dimension significative.
+1. Ajustement des poids en fonction de la quantité de données?
+1. Les intervalles sans données ne sont pas pris en compte, et le coefficient de normalisation est ajusté pour normaliser seulement les données présentes.
+1. → Seuillage en fonction du coefficient de normalisation
+1. → Seuillage pour éliminer les valeurs trop faibles/trop fortes.
+1. → Discrétisation et normalisation des niveau en fonction de n intervalles
+1. → Filtre sur la durée?
