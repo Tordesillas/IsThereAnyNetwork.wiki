@@ -6,7 +6,6 @@
 
 
 ![Alt text](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/ComponentDiagram.svg?sanitize=true)
-<img src="https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/ComponentDiagram.svg?sanitize=true">
 
 ## Diagramme de déploiement
 
