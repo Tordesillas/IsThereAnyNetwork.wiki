@@ -5,8 +5,8 @@
 ![Diagramme de composant](https://github.com/Tordesillas/IsThereAnyNetwork/tree/master/doc/DeploymentDiagram.svg?sanitize=true)
 
 
-![Alt text](https://raw.github.com/potherca-blog/StackOverflow/master/question.13808020.include-an-svg-hosted-on-github-in-markdown/controllers_brief.svg?sanitize=true)
-<img src="https://raw.github.com/potherca-blog/StackOverflow/master/question.13808020.include-an-svg-hosted-on-github-in-markdown/controllers_brief.svg?sanitize=true">
+![Alt text](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/ComponentDiagram.svg?sanitize=true)
+<img src="https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/ComponentDiagram.svg?sanitize=true">
 
 ## Diagramme de déploiement
 
