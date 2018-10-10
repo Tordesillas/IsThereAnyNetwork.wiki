@@ -16,3 +16,7 @@ Les intervalles sans données ne sont pas pris en compte, et le coefficient de n
 1. Seuillage pour éliminer les valeurs trop faibles/trop fortes.
 1. Discrétisation et normalisation des niveau en fonction de n intervalles
 1. Filtre sur la durée?
+
+## Diagramme de flux de données
+
+![Diagramme de flux de données](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/DataFlowDiagram.png?sanitize=true)
