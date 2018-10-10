@@ -19,4 +19,5 @@ Un serveur node.js est facile à déployer et bien intégré avec une base de do
 ## Outils de déploiement
 
 **Docker** : technologie connue par tous les membres du groupe, fiable et légère
+
 **Gitlab CI** : intégration continue — construction et déploiement automatisée des images Docker [Pipeline](https://iroha.miaounyan.eu/piernov/IsThereAnyNetwork/pipelines)
