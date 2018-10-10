@@ -14,5 +14,5 @@ Groupe :
 + [_Description du projet_](https://github.com/Tordesillas/IsThereAnyNetwork/wiki/Project-Description)
 + [_Description de l'architecture fonctionnelle_](https://github.com/Tordesillas/IsThereAnyNetwork/wiki/Functional-Architecture-Description)
 + [_Description du modèle de déploiement_](https://github.com/Tordesillas/IsThereAnyNetwork/wiki/Deployment-Model-Description)
-+ [_Description des outils méthodologiques et de développement / déploiement_](https://github.com/Tordesillas/IsThereAnyNetwork/wiki/Deployment-/-Development-And-Methodology-Tools-Description)
++ [_Description des outils méthodologiques et de développement / déploiement_](https://github.com/Tordesillas/IsThereAnyNetwork/wiki/Deployment,-Development-And-Methodology-Tools-Description)
 + [_Sprints & Prototypes_](https://github.com/Tordesillas/IsThereAnyNetwork/wiki/Sprints-&-Prototypes)
