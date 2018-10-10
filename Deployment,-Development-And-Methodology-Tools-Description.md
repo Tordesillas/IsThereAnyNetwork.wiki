@@ -11,7 +11,7 @@
 **Application cliente** : Application native sous Android  
 Android nous donne la possibilité d’accéder aux informations de réception, ce qui n’est pas le cas sous iOS (API privée sur iOS 9 et 10, incompatible avec 11+).
 
-**Serveur** : node.js  
+**Serveur** : node.js/ExpressJS
 
 **Base de données** : MongoDB  
 Un serveur node.js est facile à déployer et bien intégré avec une base de données MangoDB.
