@@ -12,6 +12,7 @@
 Android nous donne la possibilité d’accéder aux informations de réception, ce qui n’est pas le cas sous iOS (API privée sur iOS 9 et 10, incompatible avec 11+).
 
 **Serveur** : node.js  
+
 **Base de données** : MangoDB  
 Un serveur node.js est facile à déployer et bien intégré avec une base de données MangoDB.
 
