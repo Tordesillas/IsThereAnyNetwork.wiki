@@ -19,4 +19,4 @@ Les intervalles sans données ne sont pas pris en compte, et le coefficient de n
 
 ## Diagramme de flux de données
 
-![Diagramme de flux de données](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/DataFlowDiagram.png?sanitize=true)
+![Diagramme de flux de données](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/DataFlowDiagram.svg?sanitize=true)
