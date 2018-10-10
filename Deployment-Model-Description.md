@@ -6,4 +6,4 @@
 
 ## Diagramme de déploiement
 
-![Diagramme de déploiement](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/DeploymentDiagram.svg?sanitize=true)
+![Diagramme de déploiement](https://raw.githubusercontent.com/Tordesillas/IsThereAnyNetwork/master/doc/DeploymentDiagram.png?sanitize=true)
