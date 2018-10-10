@@ -4,7 +4,7 @@
 
 ## GANTT
 
-[**Voir ici**](example.com)
+[**Voir ici**](http://www.example.com)
 
 ## Outils de développement
 
