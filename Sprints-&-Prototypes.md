@@ -18,4 +18,9 @@ Obtenir un comparatif du réseau de plusieurs opérateurs dans une zone.
 ### Prototype 4 :
 Lancement automatique en arrière plan du scan selon préférence utilisateur.
 Affichage de zones de couleur sur une carte afin de représenter le réseau à différents endroits.
-Une troisième dimension (temps : plage horaire) est disponible pour observer la couverture réseau
+Une troisième dimension (temps : plage horaire) est disponible pour observer la couverture réseau.
+
+### Prototype 5 :
+Mise en cache des données côté serveur.
+Proposer un déplacement sur la carte avec la possibilité de zoomer.
+Une augmentation des performances pour l'affichage de la carte serait un plus.
