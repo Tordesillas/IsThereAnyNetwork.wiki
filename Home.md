@@ -1,6 +1,6 @@
 # IsThereAnyNetwork : Cartographie de couverture réseau en 3 dimensions
 
-L’application **IsThereAnyNetwork** aura pour objectif l’affichage de la couverture réseau dans une zone. Ainsi, l’utilisateur pourra voir s’il est correctement couvert par son opérateur et comparer la couverture proposée par les autres opérateurs selon la zone et la plage horaire. Les données sont récupérées par les utilisateurs. Ceux-ci enverront régulièrement des statistiques du réseau disponible sur leur téléphone.
+L’application **IsThereAnyNetwork** a pour objectif l’affichage de la couverture réseau dans une zone. Ainsi, l’utilisateur peut voir s’il est correctement couvert par son opérateur et comparer la couverture proposée par les autres opérateurs selon la zone et la plage horaire. Les données sont récupérées par les utilisateurs. Ceux-ci enverront régulièrement des statistiques du réseau disponible sur leur téléphone.
 
 ---
 
