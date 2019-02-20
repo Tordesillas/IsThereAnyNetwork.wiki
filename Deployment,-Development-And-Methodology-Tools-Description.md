@@ -23,3 +23,6 @@ Un serveur node.js est facile à déployer et bien intégré avec une base de do
 **docker-compose** : orchestration des conteneurs Docker de la base de données et du service web
 
 **Gitlab CI** : intégration continue — construction et déploiement automatisée des images Docker [Pipeline](https://iroha.miaounyan.eu/piernov/IsThereAnyNetwork/pipelines)
+
+## Déploiement
+Voir [server/README.md](https://github.com/Tordesillas/IsThereAnyNetwork/blob/master/server/README.md)
